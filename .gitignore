@@ -1,0 +1,20 @@
+# .gitignore for IWR6843 Project
+
+# Binary files (too large for GitHub, download from TI)
+*.bin
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+*.txt
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
